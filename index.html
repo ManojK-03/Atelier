@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24211f">
+  <meta name="description" content="ATELIER — a journal of art, spaces, culture and the everyday.">
+  <title>ATELIER — A Journal of the Everyday</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span>ISSUE NO. 04</span><span>A COLLECTION OF THOUGHTS, OBJECTS & OBSERVATIONS</span><span>EST. MMXXIV</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#" aria-label="Atelier home">ATELIER<span>®</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#journal">Journal</a><a href="#about">About</a><a href="#letters">Letters</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch color theme" title="Switch theme">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.6 8.6 0 1 0 20.2 15.4Z"/></svg>
+      </button>
+      <a class="subscribe-link" href="#letters">Subscribe <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-kicker"><span class="kicker-line"></span> THE ART OF NOTICING</div>
+      <div class="hero-title-wrap">
+        <h1>A journal for<br><em>the in-between.</em></h1>
+        <p class="hero-copy">Notes on art, spaces, culture and the quiet beauty of everyday life. A place to pause, look closer, and feel a little more.</p>
+      </div>
+      <div class="hero-bottom">
+        <span>VOL. 01 — 2026</span>
+        <a href="#journal" class="text-link">EXPLORE THE JOURNAL <span>↓</span></a>
+        <span class="hero-location">A SLOWER KIND OF STORYTELLING</span>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1800&q=85" alt="Quiet, sunlit creative studio interior">
+        <div class="image-caption"><span>FIG. 01</span><span>THE BEAUTY OF ORDINARY THINGS</span></div>
+      </div>
+      <div class="hero-side-note">COLLECTED WITH CURIOSITY · READ WITH INTENTION</div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <span class="section-index">01 / A NOTE</span>
+      <p>We believe the most meaningful things are often found in the <em>smallest details.</em> ATELIER is an independent journal about seeing the familiar in a different light.</p>
+      <a href="#letters" class="round-arrow" aria-label="Discover more">↗</a>
+    </section>
+
+    <section class="journal-section" id="journal">
+      <div class="section-heading">
+        <div><span class="eyebrow">THE LATEST EDITION</span><h2>From the <em>journal.</em></h2></div>
+        <a class="text-link desktop-only" href="#journal-grid">VIEW ALL STORIES <span>↗</span></a>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter journal entries">
+        <button class="filter active" data-filter="all">All stories <span>06</span></button>
+        <button class="filter" data-filter="spaces">Spaces</button>
+        <button class="filter" data-filter="objects">Objects</button>
+        <button class="filter" data-filter="culture">Culture</button>
+        <button class="filter" data-filter="notes">Field notes</button>
+      </div>
+
+      <div class="journal-grid" id="journal-grid">
+        <article class="journal-card featured-card" data-category="spaces">
+          <a class="card-image tall-image" href="#letters"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Warm minimalist living room"><span class="image-number">01</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>SPACES</span><span>08 MIN READ</span></div>
+          <h3><a href="#letters">The quiet language<br>of a considered space</a></h3>
+          <p class="card-excerpt">On the rooms we return to, the objects we keep, and the feeling of being at home.</p>
+          <div class="card-footer"><span>12 NOVEMBER 2026</span><span>BY THE EDITORS</span></div>
+        </article>
+        <article class="journal-card" data-category="objects">
+          <a class="card-image" href="#letters"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1000&q=85" alt="Still life of carefully arranged objects"><span class="image-number">02</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>OBJECTS</span><span>05 MIN READ</span></div>
+          <h3><a href="#letters">An ode to things<br>made to last</a></h3>
+          <p class="card-excerpt">Finding meaning in the imperfect, the tactile, and the things that age beautifully.</p>
+          <div class="card-footer"><span>04 NOVEMBER 2026</span><span>BY M. RIVERA</span></div>
+        </article>
+        <article class="journal-card" data-category="culture">
+          <a class="card-image" href="#letters"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=85" alt="Artist's studio with paintings"><span class="image-number">03</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>CULTURE</span><span>06 MIN READ</span></div>
+          <h3><a href="#letters">A life arranged<br>around making</a></h3>
+          <p class="card-excerpt">Inside the daily rituals of artists who choose process over perfection.</p>
+          <div class="card-footer"><span>28 OCTOBER 2026</span><span>BY E. PARK</span></div>
+        </article>
+        <article class="journal-card" data-category="notes">
+          <a class="card-image" href="#letters"><img src="https://images.unsplash.com/photo-1455390582262-044c?auto=format&fit=crop&w=1000&q=85" alt="Notebook and writing tools on a desk"><span class="image-number">04</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>FIELD NOTES</span><span>03 MIN READ</span></div>
+          <h3><a href="#letters">A few thoughts<br>on paying attention</a></h3>
+          <p class="card-excerpt">A small reminder to notice what is already here, waiting to be seen.</p>
+          <div class="card-footer"><span>19 OCTOBER 2026</span><span>BY THE EDITORS</span></div>
+        </article>
+        <article class="journal-card" data-category="spaces">
+          <a class="card-image" href="#letters"><img src="https://images.unsplash.com/photo-1449247709967-d4461a6a6103?auto=format&fit=crop&w=1000&q=85" alt="Architectural detail in soft daylight"><span class="image-number">05</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>SPACES</span><span>04 MIN READ</span></div>
+          <h3><a href="#letters">Light, shadow, and<br>the passage of time</a></h3>
+          <p class="card-excerpt">How the changing light gives a familiar corner a different kind of life.</p>
+          <div class="card-footer"><span>11 OCTOBER 2026</span><span>BY M. RIVERA</span></div>
+        </article>
+        <article class="journal-card" data-category="objects">
+          <a class="card-image" href="#letters"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1000&q=85" alt="Books and objects on a shelf"><span class="image-number">06</span><span class="image-arrow">↗</span></a>
+          <div class="card-meta"><span>OBJECTS</span><span>05 MIN READ</span></div>
+          <h3><a href="#letters">The personal archive</a></h3>
+          <p class="card-excerpt">Books, keepsakes, and the little collections that quietly tell our stories.</p>
+          <div class="card-footer"><span>02 OCTOBER 2026</span><span>BY E. PARK</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No stories in this category just yet.</p>
+    </section>
+
+    <section class="quote-section">
+      <span class="eyebrow">A THOUGHT TO KEEP</span>
+      <blockquote>“There is a particular kind of magic in <em>looking closely.</em>”</blockquote>
+      <span class="quote-credit">— NOTES FROM THE ATELIER</span>
+      <div class="quote-ornament">✳</div>
+    </section>
+
+    <section class="newsletter" id="letters">
+      <div class="newsletter-left"><span class="eyebrow">THE ATELIER LETTER</span><h2>A little room<br>for <em>inspiration.</em></h2><p>Occasional notes, new stories, and things worth noticing. Delivered thoughtfully, never noisily.</p></div>
+      <form class="newsletter-form" id="newsletterForm">
+        <label for="email">YOUR EMAIL ADDRESS</label>
+        <div class="email-field"><input type="email" id="email" placeholder="name@example.com" required><button type="submit" aria-label="Subscribe">↗</button></div>
+        <p class="form-note" id="formNote">By subscribing, you agree to receive occasional letters from ATELIER.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="wordmark footer-wordmark" href="#">ATELIER<span>®</span></a><p>A journal of the everyday.<br>Made slowly, read thoughtfully.</p><a href="#" class="back-top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom"><span>© 2026 ATELIER JOURNAL</span><div><a href="#about">ABOUT</a><a href="#letters">CONTACT</a><a href="#letters">INSTAGRAM ↗</a></div><span>DESIGNED WITH INTENTION.</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
